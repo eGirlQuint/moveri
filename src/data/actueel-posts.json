@@ -1,5 +1,237 @@
 [
   {
+    "slug": "sport-doet-goed",
+    "category": "blog",
+    "categoryLabel": {
+      "nl": "Blog",
+      "en": "Blog"
+    },
+    "date": {
+      "nl": "December 2026",
+      "en": "December 2026"
+    },
+    "meta": {
+      "nl": "Veilig sportklimaat",
+      "en": "Safe sport climate"
+    },
+    "author": "Irene Faber",
+    "title": {
+      "nl": "Sport doet goed. Toch?",
+      "en": "Sport is good for you. Right?"
+    },
+    "excerpt": {
+      "nl": "Vier lessen over veiligheid, ontwikkeling en de kracht van een positief sportklimaat.",
+      "en": "Four lessons on safety, development and the power of a positive sport climate."
+    },
+    "heroImage": {
+      "src": "/images/actueel-safeguarding.webp",
+      "alt": {
+        "nl": "Een tablet met de podcast Safeguarding Explained met Gretchen Kerr, naast een koptelefoon",
+        "en": "A tablet showing the podcast Safeguarding Explained with Gretchen Kerr, next to a pair of headphones"
+      }
+    },
+    "body": [
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Onlangs kwam ik de podcast Deconstructing Safeguarding tegen, waarin professor Gretchen Kerr vertelt over veiligheid, welzijn en ontwikkeling in de sport. Tijdens het luisteren werd ik geraakt door de parallellen met mijn eigen onderzoek naar duurzame talentontwikkeling. In mijn habilitatiethesis Fulfilling Potential in Youth Sport (2024) stond de vraag centraal hoe we sport zo kunnen inrichten dat kinderen hun potentieel kunnen ontwikkelen. Kerr benadert dit vraagstuk vanuit safeguarding, maar raakt aan dezelfde overtuiging: de positieve effecten van sport ontstaan niet vanzelf. Vanuit verschillende invalshoeken komen we zo bij dezelfde fundamentele vraag:"
+          }
+        ],
+        "en": [
+          {
+            "text": "I recently came across the podcast Deconstructing Safeguarding, in which Professor Gretchen Kerr talks about safety, wellbeing and development in sport. While listening, I was struck by the parallels with my own research on sustainable talent development. My habilitation thesis Fulfilling Potential in Youth Sport (2024) centred on the question of how we can organise sport so that children can develop their potential. Kerr approaches this issue from the perspective of safeguarding, but arrives at the same conviction: the positive effects of sport do not happen by themselves. Coming from different angles, we end up at the same fundamental question:"
+          }
+        ]
+      },
+      {
+        "kind": "quote",
+        "kicker": {
+          "nl": "De centrale vraag",
+          "en": "The central question"
+        },
+        "nl": "Hoe creëren we een sportomgeving waarin iedereen écht tot zijn recht komt?",
+        "en": "How do we create a sport environment in which everyone can truly thrive?"
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Bij een veilig sportklimaat denk je misschien in eerste instantie aan het voorkomen van grensoverschrijdend gedrag. Gedragscodes, meldprocedures en preventieprogramma’s zijn daarbij belangrijk en noodzakelijk. Maar Kerr pleit voor een bredere kijk op safeguarding. Het gaat niet alleen om het voorkomen van schade, maar ook om het actief bevorderen van welzijn, plezier en ontwikkeling."
+          }
+        ],
+        "en": [
+          {
+            "text": "When you think of a safe sport climate, you may first think of preventing abuse and misconduct. Codes of conduct, reporting procedures and prevention programmes are important and necessary in that respect. But Kerr argues for a broader view of safeguarding. It is not only about preventing harm, but also about actively promoting wellbeing, enjoyment and development."
+          }
+        ]
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Een sportomgeving waarin niemand wordt vernederd of bedreigd, is immers niet automatisch een omgeving waarin iedereen zich gezien, gewaardeerd en gestimuleerd voelt. Veiligheid is niet het eindpunt, maar de basis voor positieve ontwikkeling."
+          }
+        ],
+        "en": [
+          {
+            "text": "After all, a sport environment in which no one is humiliated or threatened is not automatically one in which everyone feels seen, valued and encouraged. Safety is not the end point, but the foundation for positive development."
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "nl": "Vier belangrijke lessen",
+        "en": "Four key lessons"
+      },
+      {
+        "kind": "tipsList",
+        "items": [
+          {
+            "title": {
+              "nl": "Sport is niet vanzelf goed",
+              "en": "Sport is not automatically good"
+            },
+            "text": {
+              "nl": "Sport kan bijdragen aan gezondheid, zelfvertrouwen en sociale ontwikkeling. Maar die positieve effecten ontstaan niet automatisch. Sport kan ook leiden tot prestatiedruk, uitsluiting of overbelasting. Het verschil zit voor een belangrijk deel in de omgeving die we creëren. Voelen mensen zich veilig, ervaren ze plezier en krijgen ze de ruimte om te groeien?",
+              "en": "Sport can contribute to health, self-confidence and social development. But those positive effects do not arise automatically. Sport can also lead to performance pressure, exclusion or overload. The difference lies to a large extent in the environment we create. Do people feel safe, do they experience enjoyment, and are they given room to grow?"
+            }
+          },
+          {
+            "title": {
+              "nl": "Ontwikkeling gaat verder dan presteren",
+              "en": "Development goes beyond performance"
+            },
+            "text": {
+              "nl": "Winnen, beter worden en grenzen verleggen horen bij sport. Maar sport biedt zoveel meer. Denk aan leren samenwerken, omgaan met tegenslagen, zelfvertrouwen ontwikkelen en plezier beleven. Door verder te kijken dan de resultaten van vandaag, ontstaat ruimte voor verschillende talenten, ambities en ontwikkelpaden. Succes betekent niet voor iedereen hetzelfde.",
+              "en": "Winning, improving and pushing boundaries are part of sport. But sport offers so much more: learning to work together, dealing with setbacks, building self-confidence and having fun. Looking beyond today’s results creates room for different talents, ambitions and development pathways. Success does not mean the same thing to everyone."
+            }
+          },
+          {
+            "title": {
+              "nl": "Goede begeleiding maakt het verschil",
+              "en": "Good coaching makes the difference"
+            },
+            "text": {
+              "nl": "Trainers en coaches hebben grote invloed op hoe sporters hun sport beleven. Technische kennis is belangrijk, maar niet voldoende. Goede begeleiding vraagt ook om pedagogische deskundigheid, aandacht voor individuele behoeften en het vermogen om uit te dagen zonder te beschadigen. Juist de dagelijkse interacties, feedback en reacties op fouten maken het verschil. Investeren in trainers en coaches is daarom essentieel.",
+              "en": "Trainers and coaches have a major influence on how athletes experience their sport. Technical knowledge is important, but not enough. Good coaching also requires pedagogical expertise, attention to individual needs and the ability to challenge without causing harm. It is precisely the everyday interactions, feedback and responses to mistakes that make the difference. Investing in trainers and coaches is therefore essential."
+            }
+          },
+          {
+            "title": {
+              "nl": "Verander hoe we succes beoordelen",
+              "en": "Change how we judge success"
+            },
+            "text": {
+              "nl": "In de sport meten we succes vaak aan overwinningen, medailles en selecties. Maar wat zegt dat over de kwaliteit van de sportomgeving? Wat als we ook kijken naar welzijn, plezier, ontwikkeling en het behoud van sporters en andere betrokkenen? Dat vraagt om een bredere blik op succes én andere keuzes in beleid, financiering en waardering. Want wat we belangrijk vinden, zou ook zichtbaar moeten zijn in wat we meten en belonen.",
+              "en": "In sport, we often measure success by victories, medals and selections. But what does that say about the quality of the sport environment? What if we also looked at wellbeing, enjoyment, development and the retention of athletes and others involved? That calls for a broader view of success and different choices in policy, funding and recognition. Because what we consider important should also be visible in what we measure and reward."
+            }
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "nl": "Van voorkomen naar versterken",
+        "en": "From preventing to strengthening"
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Wat mij vooral aanspreekt in de boodschap van Kerr, is dat ze de sport uitnodigt om verder te kijken. Niet alleen naar wat we willen voorkomen, maar vooral naar wat we willen bereiken."
+          }
+        ],
+        "en": [
+          {
+            "text": "What appeals to me most in Kerr’s message is that she invites sport to look further. Not only at what we want to prevent, but above all at what we want to achieve."
+          }
+        ]
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Dat vraagt om bewuste keuzes. Hoe begeleiden we sporters? Welke ruimte krijgen zij om fouten te maken, te leren en hun eigen weg te vinden? Waar investeren we in? En waarop beoordelen we uiteindelijk het succes van onze sportorganisaties?"
+          }
+        ],
+        "en": [
+          {
+            "text": "That calls for deliberate choices. How do we coach athletes? How much room do they get to make mistakes, learn and find their own way? What do we invest in? And how do we ultimately judge the success of our sports organisations?"
+          }
+        ]
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Een positief en veilig sportklimaat is geen extraatje naast sportieve ambities. Het is een essentieel onderdeel van een omgeving waarin mensen zich kunnen ontwikkelen en prestaties kunnen leveren."
+          }
+        ],
+        "en": [
+          {
+            "text": "A positive and safe sport climate is not an optional extra alongside sporting ambitions. It is an essential part of an environment in which people can develop and perform."
+          }
+        ]
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Misschien moeten we onszelf daarom vaker een andere vraag stellen. Niet alleen: hoe voorkomen we dat het misgaat? Maar vooral: wat doen we om ervoor te zorgen dat iedereen in de sport zijn of haar talent kan vinden, vormen en als mens tot zijn recht kan komen?"
+          }
+        ],
+        "en": [
+          {
+            "text": "Perhaps we should therefore ask ourselves a different question more often. Not only: how do we prevent things from going wrong? But above all: what are we doing to make sure that everyone in sport can find and shape their talent, and thrive as a person?"
+          }
+        ]
+      },
+      {
+        "kind": "heading",
+        "nl": "Luistertip",
+        "en": "Listening tip"
+      },
+      {
+        "kind": "p",
+        "nl": [
+          {
+            "text": "Deconstructing Safeguarding – een gesprek met professor Gretchen Kerr over safeguarding en het creëren van positieve sportomgevingen. "
+          },
+          {
+            "text": "Beluister de podcast op Spotify",
+            "href": "https://open.spotify.com/episode/3fRnuNkOrNs9SQ8yOyyuCs"
+          }
+        ],
+        "en": [
+          {
+            "text": "Deconstructing Safeguarding – a conversation with Professor Gretchen Kerr about safeguarding and creating positive sport environments. "
+          },
+          {
+            "text": "Listen to the podcast on Spotify",
+            "href": "https://open.spotify.com/episode/3fRnuNkOrNs9SQ8yOyyuCs"
+          }
+        ]
+      },
+      {
+        "kind": "spotify",
+        "episodeId": "3fRnuNkOrNs9SQ8yOyyuCs",
+        "title": {
+          "nl": "Deconstructing Safeguarding – Gretchen Kerr",
+          "en": "Deconstructing Safeguarding – Gretchen Kerr"
+        }
+      },
+      {
+        "kind": "sources",
+        "items": [
+          {
+            "citation": "Faber, I. R. (2024). Fulfilling Potential in Youth Sport: Towards a Thrifty and Sustainable Talent Approach. Habilitatiethesis, Carl von Ossietzky Universität Oldenburg.",
+            "href": "https://www.researchgate.net/publication/379653028_Fulfilling_Potential_in_Youth_Sport_-_Towards_a_thrifty_and_sustainable_talent_approach"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "ben-jij-al-ingecheckt",
     "category": "blog",
     "categoryLabel": {

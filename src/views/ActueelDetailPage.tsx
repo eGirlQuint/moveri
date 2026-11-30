@@ -180,6 +180,19 @@ function BlockRenderer({ block, lang, sourcesLabel, headingId }: { block: Block;
     case "credit":
       return <p style={{ margin: 0, fontSize: "12px", lineHeight: 1.7, fontWeight: 300, color: "#8A958E", fontFamily: "var(--font-body)" }}>{block[lang]}</p>
 
+    case "spotify":
+      return (
+        <iframe
+          src={`https://open.spotify.com/embed/episode/${block.episodeId}`}
+          title={block.title[lang]}
+          width="100%"
+          height="152"
+          style={{ border: 0, borderRadius: "12px", display: "block" }}
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+        />
+      )
+
     default:
       return null
   }

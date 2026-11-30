@@ -21,6 +21,7 @@ export type Block =
   | { kind: "tipsList"; items: Array<{ title: Bi; text: Bi }> }
   | { kind: "sources"; items: Array<{ citation: string; href?: string }> }
   | { kind: "credit"; nl: string; en: string }
+  | { kind: "spotify"; episodeId: string; title: Bi }
 
 export type Category = "workshop" | "onderzoek" | "blog"
 
