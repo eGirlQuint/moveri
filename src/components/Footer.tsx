@@ -47,7 +47,8 @@ export function Footer() {
             <img src={logoMoveri} alt="Moveri – Talent & Performance" className="h-[88px] w-auto mb-5" width={480} height={192} />
             <p style={{ ...linkStyle, color: "rgba(255,255,255,0.52)", lineHeight: "1.85" }}>
               {isNL ? "Ontdekken. Ontwikkelen. Groeien." : "Discover. Develop. Grow."}<br />
-              {isNL ? "Met aandacht voor de mens en oog voor het geheel." : "With attention for the person and an eye for the whole."}
+              {isNL ? "De sportpsycholoog van Twello," : "The sport psychologist of Twello,"}<br />
+              {isNL ? "met aandacht voor de mens en oog voor het geheel." : "with attention for the person using a holistic approach."}
             </p>
           </div>
 

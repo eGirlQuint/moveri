@@ -52,7 +52,7 @@ export const translations = {
     homeCTABtn: "Neem contact op",
 
     overMoveriLabel: "OVER MOVERI",
-    overMoveriTitle: "Persoonlijk en betrokken.\nWetenschappelijk\nonderbouwd.",
+    overMoveriTitle: "Oprecht betrokken.\nWetenschappelijk\nonderbouwd.",
     overMoveriP1: "Achter Moveri staat Irene Faber. Als sport- en prestatiepsycholoog i.o., sportwetenschapper, docent en ervaren trainer-coach verbindt zij wetenschappelijke kennis met jarenlange ervaring in sport, onderwijs en begeleiding.",
     overMoveriP2: "Met aandacht voor de mens, oog voor de context en een aanpak die werkt in de praktijk.",
     overMoveriCta: "Maak kennis met Irene",
@@ -253,7 +253,7 @@ export const translations = {
     homeCTABtn: "Get in touch",
 
     overMoveriLabel: "ABOUT MOVERI",
-    overMoveriTitle: "Personal and involved.\nScientifically\ngrounded.",
+    overMoveriTitle: "Genuinely involved.\nScientifically\ngrounded.",
     overMoveriP1: "Behind Moveri is Irene Faber. As a sport and performance psychologist in training, sports scientist, lecturer and experienced trainer-coach, she connects scientific knowledge with years of experience in sport, education and guidance.",
     overMoveriP2: "With attention for the person, an eye for context and an approach that works in practice.",
     overMoveriCta: "Meet Irene",
